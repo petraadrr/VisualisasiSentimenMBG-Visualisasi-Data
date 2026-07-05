@@ -1,0 +1,14 @@
+[
+    {
+        "name":"Neutral",
+        "value":33161
+    },
+    {
+        "name":"Positive",
+        "value":13064
+    },
+    {
+        "name":"Negative",
+        "value":7093
+    }
+]
