@@ -10,36 +10,36 @@
 
 ---
 
-## ✨ Fitur & Visualisasi Utama
+## Fitur & Visualisasi Utama
 
-### 1. 🎯 KPI Section (Key Performance Indicators)
+### 1. KPI Section (Key Performance Indicators)
 Menampilkan ringkasan metrik utama secara cepat, termasuk total interaksi, rata-rata sentimen, jumlah konten yang dianalisis, dan tingkat keterlibatan pengguna TikTok terhadap topik MBG.
 
-### 2. 🎛️ Filter Bar Interaktif (Real-Time Filtering)
+### 2. Filter Bar Interaktif (Real-Time Filtering)
 Kontrol dinamis untuk menyesuaikan seluruh grafik secara serentak:
 - **Pencarian Kata Kunci (*Search Keyword*)**: Memfilter visualisasi berdasarkan kata atau topik spesifik.
 - **Filter Sentimen**: Memilih kategori sentimen (**All**, **Positive**, **Negative**, atau **Neutral**).
 - **Pengaturan Top N**: Menentukan jumlah batas data teratas yang ingin ditampilkan (misal: 10 atau 20 kata kunci teratas).
 
-### 3. 🥧 Sentiment Pie Chart
+### 3. Sentiment Pie Chart
 Visualisasi proporsi dan persentase distribusi sentimen (Positif, Negatif, dan Netral) dari opini publik di TikTok mengenai program Makan Bergizi Gratis.
 
-### 4. 📊 Keyword Bar Chart
+### 4. Keyword Bar Chart
 Grafik batang horizontal/vertikal yang menyoroti kata kunci (*keywords*) paling dominan dan sering dibicarakan dalam komentar atau deskripsi video TikTok sesuai filter yang aktif.
 
-### 5. ☁️ Keyword Word Cloud (3D & 2D)
+### 5. Keyword Word Cloud (3D & 2D)
 Visualisasi awan kata interaktif berdimensi menggunakan teknologi **D3-Cloud** & **WordCloud** untuk memberikan gambaran intuitif mengenai topik atau isu yang paling mencolok di kalangan warganet.
 
-### 6. 📈 Sentiment Trend Chart & Activity Line Chart
+### 6. Sentiment Trend Chart & Activity Line Chart
 - **Sentiment Trend Chart**: Memantau pergerakan tren sentimen publik dari waktu ke waktu (*time series analysis*).
 - **Activity Line Chart**: Menganalisis lonjakan aktivitas tayangan (*views*), komentar, suka (*likes*), dan bagikan (*shares*) terhadap konten terkait MBG.
 
-### 7. 💡 Insight Card (Analisis & Kesimpulan Otomatis)
+### 7. Insight Card (Analisis & Kesimpulan Otomatis)
 Kartu ringkasan yang menyajikan poin-poin temuan penting (*key takeaways*) dan analisis kualitatif secara otomatis berdasarkan pola data yang sedang divisualisasikan.
 
 ---
 
-## 🛠️ Teknologi & Pustaka (Tech Stack)
+## Teknologi & Pustaka (Tech Stack)
 
 Proyek ini dibangun menggunakan teknologi web modern untuk performa tinggi dan desain visual yang responsif:
 
@@ -53,7 +53,7 @@ Proyek ini dibangun menggunakan teknologi web modern untuk performa tinggi dan d
 
 ---
 
-## 📁 Struktur Folder Proyek
+## Struktur Folder Proyek
 
 ```text
 mbg-tiktok-sentiment-dashboard/
@@ -80,7 +80,7 @@ mbg-tiktok-sentiment-dashboard/
 
 ---
 
-## 🚀 Cara Instalasi & Menjalankan secara Lokal
+## Cara Instalasi & Menjalankan secara Lokal
 
 ### 1. Prasyarat (Prerequisites)
 Pastikan Anda telah menginstal [Node.js](https://nodejs.org/) (versi 18+ direkomendasikan) di komputer Anda.
@@ -107,7 +107,7 @@ Buka browser dan akses URL yang muncul di terminal (biasanya `http://localhost:5
 
 ---
 
-## 🏗️ Build untuk Produksi (Production Build)
+## Build untuk Produksi (Production Build)
 
 Untuk membuat *bundle* aplikasi statis yang siap di-deploy (ke Vercel, Netlify, atau GitHub Pages):
 ```bash
@@ -117,6 +117,6 @@ npm run preview   # Untuk melihat pratinjau hasil build di lokal
 
 ---
 
-## 👨‍💻 Kontributor & Lisensi
+## Kontributor & Lisensi
 Proyek Akhir Visualisasi Data — **Program Makan Bergizi Gratis (MBG) TikTok Sentiment Analysis**.
 © 2026 Tim Pengembang Dashboard Visualisasi Data.
